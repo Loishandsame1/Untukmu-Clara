@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untukmu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Dancing+Script:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stage">
+
+  <!-- SCENE 1: Envelope -->
+  <div id="envelope-scene">
+    <div class="eyebrow">Untukmu Clara</div>
+    <div class="envelope" id="envelope" tabindex="0" role="button" aria-label="Buka amplop">
+      <div class="envelope-body"></div>
+      <div class="envelope-shadow-fold"></div>
+      <div class="envelope-flap"></div>
+      <div class="seal">C</div>
+    </div>
+    <div class="hint">klik segelnya untuk membuka</div>
+  </div>
+
+  <!-- SCENE 2: Letter -->
+  <div id="letter-scene">
+    <div class="paper">
+      <p class="salutation" id="salutation"></p>
+      <p class="letter-text" id="letter-text"><span class="cursor"></span></p>
+      <p class="signature" id="signature" style="opacity:0;">— dari Aloy Ganteng</p>
+    </div>
+    <button class="btn-next" id="btnNext" style="display:none;">Lanjut baca →</button>
+  </div>
+
+  <!-- SCENE 3: Question -->
+  <div id="question-scene">
+    <p class="question">Jadi... maukah kamu memberiku kesempatan?</p>
+    <div class="buttons">
+      <button class="btn-yes" id="btnYes">Ya, aku mau</button>
+      <button class="btn-no" id="btnNo">Nanti dulu</button>
+    </div>
+    <p class="counter-note" id="counterNote" style="opacity:0;">tombol itu sepertinya malu-malu ya</p>
+  </div>
+
+  <!-- SCENE 4: Final -->
+  <div id="final-scene">
+    <div class="final-heart">💛</div>
+    <p class="final-text">Terima kasih sudah membaca sampai akhir.<br>Hayuk PalPalPale. Mabar FF yok</p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
